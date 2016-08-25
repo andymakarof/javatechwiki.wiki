@@ -18,3 +18,6 @@
 ## Spring
 
 - Spring is an [[IoC]] (Inversion of Control) container (core of Spring) and is used to wire things using [[dependency injection]]. Spring provides additional services like transaction management and seamless integration of various other technologies.
+
+[[Java Termins]]
+
